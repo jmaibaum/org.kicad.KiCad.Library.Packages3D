@@ -17,8 +17,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/kicad/libraries/kicad-packages3d.git
-        commit: 8975715167d1a76f9b44be155ac02326f704cdbb
-        tag: 10.0.8
+        commit: 706ebf838bc436fbfd8ff19ad9da44e89574bc11
+        tag: 10.0.9
         x-checker-data:
           type: json
           url: 
